@@ -26,3 +26,18 @@ function setMenu(open) {
 
 menuButton.addEventListener("click", () => setMenu(mobileMenu.classList.contains("hidden")));
 mobileMenu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+// Copy the BibTeX citation
+const copyButton = document.getElementById("copy-citation");
+if (copyButton) {
+  const copyLabel = copyButton.querySelector("span");
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById("citation").textContent);
+      copyLabel.textContent = "Copied";
+    } catch {
+      copyLabel.textContent = "Copy failed";
+    }
+    setTimeout(() => { copyLabel.textContent = "Copy BibTeX"; }, 2000);
+  });
+}

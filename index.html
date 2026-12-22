@@ -43,6 +43,8 @@
     <symbol id="i-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.3-.4 6.8-1.6 6.8-7A5.4 5.4 0 0 0 19.3 4 5 5 0 0 0 19.2.5S18 0 15 2a13.4 13.4 0 0 0-7 0C5-.1 3.8.5 3.8.5A5 5 0 0 0 3.7 4a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.5 6.5 6.8 7A4.8 4.8 0 0 0 8 18v4" /></symbol>
     <symbol id="i-menu"><path d="M4 7h16" /><path d="M4 17h16" /></symbol>
     <symbol id="i-x"><path d="m6 6 12 12" /><path d="m18 6-12 12" /></symbol>
+    <symbol id="i-mail"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></symbol>
+    <symbol id="i-copy"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" /></symbol>
     <symbol id="i-external"><path d="M15 4h5v5" /><path d="M10 14 20 4" /><path d="M20 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h6" /></symbol>
   </svg>
 
@@ -61,6 +63,7 @@
           <a href="#explore" class="text-sm font-bold text-ink/70 transition-colors hover:text-orange">Explore</a>
           <a href="#dataset" class="text-sm font-bold text-ink/70 transition-colors hover:text-orange">Dataset</a>
           <a href="#research" class="text-sm font-bold text-ink/70 transition-colors hover:text-orange">Research</a>
+          <a href="#author" class="text-sm font-bold text-ink/70 transition-colors hover:text-orange">Author</a>
         </nav>
 
         <div class="hidden items-center gap-3 md:flex">
@@ -86,6 +89,7 @@
         <a href="#explore" class="rounded-xl px-3 py-3 font-bold hover:bg-forest/5">Explore</a>
         <a href="#dataset" class="rounded-xl px-3 py-3 font-bold hover:bg-forest/5">Dataset</a>
         <a href="#research" class="rounded-xl px-3 py-3 font-bold hover:bg-forest/5">Research</a>
+        <a href="#author" class="rounded-xl px-3 py-3 font-bold hover:bg-forest/5">Author</a>
         </div>
       </nav>
     </header>
@@ -361,6 +365,71 @@
         </div>
       </section>
 
+      <!-- ===== AUTHOR ===== -->
+      <section id="author" class="py-24 sm:py-32">
+        <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1fr] lg:items-center lg:px-8">
+          <div class="min-w-0">
+            <div class="mb-5 flex items-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-forest">
+              <span class="h-px w-7 bg-orange"></span>
+              Meet the author
+            </div>
+            <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
+              <img src="images/manjit_baishya.jpg" width="400" height="400" loading="lazy" alt="Portrait of Manjit Baishya" class="h-28 w-28 shrink-0 rounded-full object-cover ring-4 ring-lime sm:h-32 sm:w-32" />
+              <div>
+                <h2 class="text-5xl font-black leading-none tracking-[-0.05em] text-forest sm:text-6xl">Manjit Baishya</h2>
+                <p class="mt-3 font-mono text-xs font-bold uppercase tracking-widest text-orange">Creator and maintainer · Tezpur University, India</p>
+              </div>
+            </div>
+            <p class="mt-8 max-w-xl text-base font-medium leading-8 text-ink/60">
+              Manjit Baishya is a data enthusiast who turns raw data into insights, and the author of
+              CLICK. Manjit created the dataset end to end: the SAM 3 and Label Studio annotation
+              pipeline, the single-class and multi-class YOLO and COCO releases, and the baseline
+              training notebook.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="https://github.com/manjit-baishya-datascience" class="flex items-center gap-2 rounded-full border border-forest/25 px-4 py-2.5 text-sm font-extrabold text-forest transition-colors hover:border-forest hover:bg-white">
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-github"/></svg>
+                GitHub
+              </a>
+              <a href="https://huggingface.co/manjt" class="flex items-center gap-2 rounded-full border border-forest/25 px-4 py-2.5 text-sm font-extrabold text-forest transition-colors hover:border-forest hover:bg-white">
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-external"/></svg>
+                Hugging Face
+              </a>
+              <a href="https://www.kaggle.com/manjitbaishya001" class="flex items-center gap-2 rounded-full border border-forest/25 px-4 py-2.5 text-sm font-extrabold text-forest transition-colors hover:border-forest hover:bg-white">
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-external"/></svg>
+                Kaggle
+              </a>
+              <a href="mailto:manjitbaishya01@gmail.com" class="flex items-center gap-2 rounded-full border border-forest/25 px-4 py-2.5 text-sm font-extrabold text-forest transition-colors hover:border-forest hover:bg-white">
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-mail"/></svg>
+                Email
+              </a>
+            </div>
+          </div>
+          <div class="min-w-0 rounded-[2rem] bg-forest p-6 text-white sm:p-10">
+            <div class="mb-6 flex items-center justify-between gap-4 border-b border-white/15 pb-5">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-white/50">Cite CLICK</p>
+              <button id="copy-citation" type="button" class="flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-extrabold text-lime transition-colors hover:bg-white/20">
+                <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-copy"/></svg>
+                <span>Copy BibTeX</span>
+              </button>
+            </div>
+            <pre id="citation" class="overflow-x-auto font-mono text-xs leading-6 text-white/80">@dataset{baishya_click_2026,
+  author    = {Baishya, Manjit},
+  title     = {CLICK Trash Dataset},
+  year      = {2026},
+  version   = {2},
+  publisher = {Mendeley Data},
+  doi       = {10.17632/htcvvz6fm2.2},
+  url       = {https://doi.org/10.17632/htcvvz6fm2.2}
+}</pre>
+            <p class="mt-6 text-sm font-medium leading-6 text-white/55">
+              If CLICK helps your paper, product or derived dataset, please cite it using the DOI
+              <a href="https://doi.org/10.17632/htcvvz6fm2.2" class="font-bold text-lime underline underline-offset-2">10.17632/htcvvz6fm2.2</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <!-- ===== DOWNLOAD ===== -->
       <section id="download" class="bg-lime py-24 sm:py-32">
         <div class="mx-auto max-w-5xl px-5 text-center">
@@ -427,6 +496,7 @@
         <div class="flex flex-wrap gap-x-6 gap-y-3 font-mono text-xs font-bold uppercase tracking-widest text-white/55">
           <a href="#about" class="hover:text-lime">About</a>
           <a href="#research" class="hover:text-lime">Research</a>
+          <a href="#author" class="hover:text-lime">Author</a>
           <a href="https://github.com/manjit-baishya-datascience/CLICK-Trash-Detection-Dataset" class="hover:text-lime">GitHub</a>
           <a href="https://creativecommons.org/licenses/by/4.0/" class="hover:text-lime">License: CC BY 4.0</a>
           <a href="https://github.com/manjit-baishya-datascience/CLICK-Trash-Detection-Dataset/issues" class="hover:text-lime">Report an issue</a>
