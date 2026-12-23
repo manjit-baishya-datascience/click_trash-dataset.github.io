@@ -134,9 +134,13 @@
 
           <div class="relative mx-auto w-full max-w-3xl lg:ml-4">
             <div class="relative">
-            <!-- Test videos as GIFs: media/{none,single,multi}/N.gif, switched by script.js -->
-            <div class="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] bg-forest shadow-2xl shadow-forest/20">
-              <img id="hero-gif" class="h-full w-full object-cover" src="media/single/2.gif" width="480" height="360" alt="Test video 2: a plastic soft-drink bottle on dry ground, with the detector's boxes" />
+            <!-- Test videos: frames from media/N.jpg drawn on the canvas, with the boxes in media/boxes.js drawn as an SVG overlay by script.js -->
+            <div id="hero-player" role="img" aria-label="Test video 2: a plastic soft-drink bottle on dry ground, with the detector's boxes" class="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] bg-forest shadow-2xl shadow-forest/20">
+              <img id="hero-gif" class="absolute inset-0 h-full w-full object-cover" src="images/trash_1038_original_crop.jpg" width="400" height="300" alt="" /><!-- shown only if scripts are off -->
+              <canvas id="hero-canvas" class="absolute inset-0 h-full w-full" width="400" height="300"></canvas>
+              <div id="hero-shade" class="absolute inset-0 bg-gradient-to-t from-forest/55 via-transparent to-transparent transition-opacity duration-300"></div>
+              <svg id="hero-boxes" class="absolute inset-0 h-full w-full" aria-hidden="true"></svg>
+              <span id="hero-objects" class="absolute bottom-6 right-6 rounded-full border border-white/30 bg-black/20 px-3 py-1.5 font-mono text-[10px] text-white backdrop-blur" aria-hidden="true"></span>
             </div>
             <div class="absolute -right-2 -top-8 rounded-2xl bg-lime px-4 py-2 sm:top-12 sm:p-5 text-forest shadow-xl sm:-right-8">
               <p class="font-mono text-[10px] font-bold uppercase tracking-widest">Checked by hand</p>
@@ -515,6 +519,7 @@
     </footer>
   </div>
 
-  <script src="script.js"></script>
+  <script src="media/boxes.js?v=4"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
