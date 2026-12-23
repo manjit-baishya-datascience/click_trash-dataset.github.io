@@ -133,21 +133,10 @@
           </div>
 
           <div class="relative mx-auto w-full max-w-3xl lg:ml-4">
+            <div class="relative">
+            <!-- Test videos as GIFs: media/{none,single,multi}/N.gif, switched by script.js -->
             <div class="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] bg-forest shadow-2xl shadow-forest/20">
-              <!-- trash (616).jpg, cropped. The boxes below are its real annotations. -->
-              <img class="h-full w-full object-cover" src="images/trash_616_hero.jpg" width="1600" height="1200" alt="Three discarded plastic packets lying among twigs, dead leaves and soil" />
-              <div class="absolute inset-0 bg-gradient-to-t from-forest/55 via-transparent to-transparent"></div>
-              <div class="absolute border-2 border-lime" style="left:47.3%;top:28.9%;width:11.4%;height:16.1%">
-                <span class="absolute -top-6 left-0 whitespace-nowrap bg-lime px-2 py-1 font-mono text-[10px] font-bold leading-4 text-forest">Plastic Packet</span>
-              </div>
-              <div class="absolute border-2 border-lime" style="left:22.2%;top:19.2%;width:11.0%;height:10.1%">
-                <span class="absolute -top-6 left-0 whitespace-nowrap bg-lime px-2 py-1 font-mono text-[10px] font-bold leading-4 text-forest">Plastic Packet</span>
-              </div>
-              <div class="absolute border-2 border-lime" style="left:60.8%;top:84.1%;width:4.8%;height:9.3%">
-              </div>
-              <div class="absolute bottom-6 right-6 text-white">
-                <span class="rounded-full border border-white/30 bg-black/20 px-3 py-1.5 font-mono text-[10px] backdrop-blur"><span class="hidden sm:inline">trash (616).jpg · </span>3 objects</span>
-              </div>
+              <img id="hero-gif" class="h-full w-full object-cover" src="media/single/2.gif" width="480" height="360" alt="Test video 2: a plastic soft-drink bottle on dry ground, with the detector's boxes" />
             </div>
             <div class="absolute -right-2 -top-8 rounded-2xl bg-lime px-4 py-2 sm:top-12 sm:p-5 text-forest shadow-xl sm:-right-8">
               <p class="font-mono text-[10px] font-bold uppercase tracking-widest">Checked by hand</p>
@@ -157,6 +146,27 @@
               <p class="font-mono text-[10px] font-bold uppercase tracking-widest text-orange">Field note</p>
               <p class="mt-2 text-sm font-bold leading-snug text-forest">Real litter. Real places. Better detection.</p>
             </div>
+
+            </div>
+
+            <!-- Player controls -->
+            <div class="mt-14 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex rounded-full border border-forest/15 bg-white p-1 shadow-sm" role="group" aria-label="Annotations">
+                <button type="button" data-mode="none" aria-pressed="false" class="mode-btn rounded-full px-3 py-2 text-xs font-extrabold text-forest transition-colors sm:px-4 sm:text-sm">None</button>
+                <button type="button" data-mode="single" aria-pressed="true" class="mode-btn rounded-full px-3 py-2 text-xs font-extrabold text-forest transition-colors sm:px-4 sm:text-sm">Single class</button>
+                <button type="button" data-mode="multi" aria-pressed="false" class="mode-btn rounded-full px-3 py-2 text-xs font-extrabold text-forest transition-colors sm:px-4 sm:text-sm">Multi class</button>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="gif-prev" type="button" aria-label="Previous video" class="grid h-10 w-10 place-items-center rounded-full border border-forest/20 text-forest transition-colors hover:border-forest hover:bg-white">
+                  <svg aria-hidden="true" class="h-4 w-4 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
+                </button>
+                <span id="gif-count" class="w-14 text-center font-mono text-xs font-bold text-forest" aria-live="polite">02 / 09</span>
+                <button id="gif-next" type="button" aria-label="Next video" class="grid h-10 w-10 place-items-center rounded-full border border-forest/20 text-forest transition-colors hover:border-forest hover:bg-white">
+                  <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+            <p id="gif-caption" class="mt-3 text-right text-xs font-semibold leading-5 text-ink/50">Boxes from the CLICK YOLO26s detector, shown at confidence 0.5 and above.</p>
           </div>
         </div>
       </section>
